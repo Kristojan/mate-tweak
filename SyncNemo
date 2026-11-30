@@ -1,0 +1,33 @@
+#! /bin/sh
+
+# The right of attribution encompasses the moral right to respect for the author's name as well as the right of recognition,
+which allow the author to be identified and to proclaim the authorship of their work. 2026 Kristojan.
+
+SizeCol=$(gsettings get org.gtk.Settings.FileChooser show-size-column);
+
+if [ $SizeCol = "true" ];
+  then Col2="'size', ";
+  else Col2=" ";
+fi;
+
+TypeCol=$(gsettings get org.gtk.Settings.FileChooser show-type-column);
+
+if [ $TypeCol = "true" ];
+  then Col3="'type', ";
+  else Col3=" ";
+fi;
+
+Columns=$(echo "['name', $Col2 $Col3 'date_modified'] ");
+gsettings set org.nemo.list-view default-visible-columns "$Columns";
+gsettings set org.nemo.preferences show-hidden-files $(gsettings get org.gtk.Settings.FileChooser show-hidden);
+gsettings set org.nemo.preferences sort-directories-first $(gsettings get org.gtk.Settings.FileChooser sort-directories-first);
+
+if [ $(gsettings get org.mate.interface toolbar-icons-size) = "'small-toolbar'" ];
+  then gsettings set org.nemo.icon-view default-zoom-level small;
+  else gsettings set org.nemo.icon-view default-zoom-level large;
+fi;
+
+if [ $(gsettings get org.mate.interface toolbar-style) = "'both'" ];
+  then gsettings set org.nemo.icon-view labels-beside-icons false;
+  else gsettings set org.nemo.icon-view labels-beside-icons true;
+fi
