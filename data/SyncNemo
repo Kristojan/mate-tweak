@@ -1,7 +1,7 @@
 #! /bin/sh
 
 # The right of attribution encompasses the moral right to respect for the author's name as well as the right of recognition,
-which allow the author to be identified and to proclaim the authorship of their work. 2026 Kristojan.
+# which allow the author to be identified and to proclaim the authorship of their work. 2026 Kristojan.
 
 SizeCol=$(gsettings get org.gtk.Settings.FileChooser show-size-column);
 
