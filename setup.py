@@ -17,6 +17,9 @@
 # along with this program; if not, write to the
 # Free Software Foundation, Inc.,
 # 51 Franklin St, Fifth Floor, Boston, MA 02110-1301, USA.
+#
+# The right of attribution encompasses the moral right to respect for the author's name as well as the right of recognition,
+which allow the author to be identified and to proclaim the authorship of their work. 2026 Kristojan.
 
 import os
 import sys
@@ -60,9 +63,11 @@ data_files = [
     ('{prefix}/share/applications'.format(prefix=sys.prefix), ['data/marco-xr_glx_hybrid.desktop',]),
     ('{prefix}/share/applications'.format(prefix=sys.prefix), ['data/marco-no-composite.desktop',]),
     ('{prefix}/share/polkit-1/actions'.format(prefix=sys.prefix), ['data/org.mate.mate-tweak.policy',]),
-    ('{prefix}/lib/mate-tweak'.format(prefix=sys.prefix), ['data/mate-tweak.ui', 'util/mate-tweak-helper']),
+    ('{prefix}/lib/mate-tweak'.format(prefix=sys.prefix), ['SyncNemo', 'data/mate-tweak.ui', 'util/mate-tweak-helper']),
+    ('/etc/xdg/autostart', ['data/Mate-Nemo-Sync.desktop']),
 ]
 data_files.extend(datafilelist('{prefix}/share/locale'.format(prefix=sys.prefix), 'build/mo'))
+
 
 cmdclass ={
     "build" : DistUtilsExtra.command.build_extra.build_extra,
@@ -75,11 +80,11 @@ setup(
     version = PROGRAM_VERSION,
     description = "MATE Tweak is a small utility to fine-tune the MATE desktop environment",
     license = 'GPLv2+',
-    author = 'Martin Wimpress',
-    url = 'https://bitbucket.org/ubuntu-mate/mate-tweak/',
+    author = 'Martin Wimpress','Kristojan',
+    url = 'https://github.com/Kristojan/mate-tweak',
     package_dir = {'': '.'},
     data_files = data_files,
     install_requires = [ 'setuptools', ],
-    scripts = ['mate-tweak', 'marco-xrender', 'marco-glx', 'marco-xr_glx_hybrid', 'marco-no-composite', 'marco-compton', 'marco-picom'],
+    scripts = ['mate-tweak', 'SyncMateNemo' , 'marco-xrender', 'marco-glx', 'marco-xr_glx_hybrid', 'marco-no-composite', 'marco-compton', 'marco-picom'],
     cmdclass = cmdclass,
 )
