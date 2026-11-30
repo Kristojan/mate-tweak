@@ -19,7 +19,7 @@
 # 51 Franklin St, Fifth Floor, Boston, MA 02110-1301, USA.
 #
 # The right of attribution encompasses the moral right to respect for the author's name as well as the right of recognition,
-which allow the author to be identified and to proclaim the authorship of their work. 2026 Kristojan.
+# which allow the author to be identified and to proclaim the authorship of their work. 2026 Kristojan.
 
 import os
 import sys
