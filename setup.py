@@ -62,7 +62,7 @@ data_files = [
     ('{prefix}/share/applications'.format(prefix=sys.prefix), ['data/marco-glx.desktop',]),
     ('{prefix}/share/applications'.format(prefix=sys.prefix), ['data/marco-xr_glx_hybrid.desktop',]),
     ('{prefix}/share/applications'.format(prefix=sys.prefix), ['data/marco-no-composite.desktop',]),
-    ('{prefix}/share/mate/autostart'.format(prefix=sys.prefix), ['data/Mate-Nemo-Sync.desktop']),    
+    ('{prefix}/share/mate/autostart'.format(prefix=sys.prefix), ['data/Mate-Nemo-Sync.desktop',]),    
     ('{prefix}/share/polkit-1/actions'.format(prefix=sys.prefix), ['data/org.mate.mate-tweak.policy',]),
     ('{prefix}/lib/mate-tweak'.format(prefix=sys.prefix), ['SyncNemo', 'data/mate-tweak.ui', 'util/mate-tweak-helper']),
 ]
