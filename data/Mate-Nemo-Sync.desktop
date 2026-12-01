@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Exec=/bin/SyncMateNemo
+Name=Mate-Nemo-Sync
+Comment=Synchronization of interface keys
+OnlyShowIn=MATE;
+NoDisplay=true
