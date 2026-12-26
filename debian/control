@@ -1,0 +1,14 @@
+Source: mate-tweak
+Section: admin
+Priority: optional
+Maintainer: Kristojan <christophe.tioni@outlook.com>
+Build-Depends: debhelper-compat (= 13), dh-python, python3-all, python3-setuptools, intltool
+Standards-Version: 4.6.2
+Rules-Requires-Root: no
+
+Package: mate-tweak
+Architecture: all
+Depends: ${misc:Depends}, ${python3:Depends}, python3-gi, gir1.2-gtk-3.0, gir1.2-glib-2.0, dconf-gsettings-backend, mesa-utils, nemo
+Description: Tweak tool for the MATE Desktop (Nemo fork)
+ Configure desktop settings, window manager and panel layouts for MATE,
+ adapted to support the Nemo file manager.
