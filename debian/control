@@ -1,7 +1,7 @@
 Source: mate-tweak
 Section: admin
 Priority: optional
-Maintainer: Kristojan <christophe.tioni@outlook.com>
+Maintainer: Kristojan <kristojan@orange.fr>
 Build-Depends: debhelper-compat (= 13), dh-python, python3-all, python3-setuptools, intltool
 Standards-Version: 4.6.2
 Rules-Requires-Root: no
