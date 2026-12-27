@@ -11,4 +11,4 @@ Dconf_Survey() {
     done
     wait
 }
-Dconf_Survey "/org/gtk/settings/file-chooser/" "/org/mate/desktop/interface/" | grep --line-buffered "^/" | while read -r line; do /usr/local/lib/SyncNemo; done
+Dconf_Survey "/org/gtk/settings/file-chooser/" "/org/mate/desktop/interface/" | grep --line-buffered "^/" | while read -r line; do /usr/lib/mate-tweak/SyncNemo; done
