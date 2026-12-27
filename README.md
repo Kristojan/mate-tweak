@@ -10,3 +10,7 @@ MATE Tweak needs translators!
 
 # Mate Tweak adaptation fork
  Enable/disable the Nemo file manager as a desktop manager.
+
+#  Personnal Package Archive:
+ You can install mate-tweak-nemo package  with adding this PPA to your system 
+* https://launchpad.net/~kristojan/+archive/ubuntu/ppa
