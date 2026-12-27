@@ -80,7 +80,7 @@ setup(
     version = PROGRAM_VERSION,
     description = "MATE Tweak is a small utility to fine-tune the MATE desktop environment",
     license = 'GPLv2+',
-    author = 'Martin Wimpress','Kristojan',
+    author = 'Martin Wimpress, Kristojan',
     url = 'https://github.com/Kristojan/mate-tweak',
     package_dir = {'': '.'},
     data_files = data_files,
