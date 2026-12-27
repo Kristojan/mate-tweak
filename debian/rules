@@ -1,4 +1,7 @@
 #!/usr/bin/make -f
 
+export PYBUILD_NAME=mate-tweak
+export PYBUILD_CLEAN_ARGS=
+
 %:
 	dh $@ --with python3 --buildsystem=pybuild
