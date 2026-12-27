@@ -85,6 +85,6 @@ setup(
     package_dir = {'': '.'},
     data_files = data_files,
     install_requires = [ 'setuptools', ],
-    scripts = ['mate-tweak', 'SyncMateNemo' , 'marco-xrender', 'marco-glx', 'marco-xr_glx_hybrid', 'marco-no-composite', 'marco-compton', 'marco-picom'],
+    scripts = ['mate-tweak', 'SyncMateNemo' , 'marco-xrender', 'marco-glx', 'marco-xr_glx_hybrid', 'marco-no-composite', 'marco-compton', 'marco-picom', 'marco-wrapper'],
     cmdclass = cmdclass,
 )
