@@ -10,6 +10,14 @@ MATE Tweak needs translators!
 
 # Mate Tweak adaptation fork
  Enable/disable the Nemo file manager as a desktop manager.
+ Adapt Mate-Tweak with nemo file manager.
+ Synchronize some mate schemas keys with nemo schemas.
+ Permit to activate/desactivate Nemo files selector options on Mate Appearance properties Interface Panel.
+ Reactivate and adapt Interface Panel on Mate-Tweak.
+ 
+ When starting a MATE session, you must set these two dconf keys to "false":
+  * org.mate.background show-desktop-icons
+  * org.nemo.desktop show-desktop-icons  
 
 #  Personnal Package Archive:
  You can install mate-tweak-nemo package  with adding this PPA to your system 
