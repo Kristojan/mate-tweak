@@ -1,7 +1,8 @@
 #!/usr/bin/make -f
 
-export PYBUILD_NAME=mate-tweak
-export PYBUILD_CLEAN_ARGS=
-
 %:
 	dh $@ --with python3 --buildsystem=pybuild
+
+override_dh_auto_clean:
+	python3 setup.py clean
+	rm -rf build .pybuild
